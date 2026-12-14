@@ -1,0 +1,152 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPOPD+idoGvj8gsxUwisuxR",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/geethubayyavarapu-png/Longterm-internship/blob/main/chapter%202\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "write a python program to add two numbers"
+      ],
+      "metadata": {
+        "id": "UZcm00JgT28M"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Add two numbers\n",
+        "\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "sum = a + b\n",
+        "\n",
+        "print(\"Addition =\", sum)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "MjI8yJtbUPv7",
+        "outputId": "95c404e6-bd35-4fef-d156-028966c15a36"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 4\n",
+            "Enter second number: 4\n",
+            "Addition = 8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "write a  py program to find remainder when a number id divided by z"
+      ],
+      "metadata": {
+        "id": "ltm65y3kVPGc"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = int(input(\"Enter a number: \"))\n",
+        "z = int(input(\"Enter the divisor: \"))\n",
+        "\n",
+        "remainder = num % z\n",
+        "\n",
+        "print(\"Remainder =\", remainder)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "h8v8ilefVcDc",
+        "outputId": "eeb67f01-01d3-42f1-8223-52ca1524f3a9"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 5\n",
+            "Enter the divisor: 3\n",
+            "Remainder = 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "check the type of varible assigned using  input () funtion"
+      ],
+      "metadata": {
+        "id": "kYOXvR7CV0YD"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = input(\"Enter a value: \")\n",
+        "\n",
+        "print(\"The type of variable is:\", type(a))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "cfIkKLXmWHHk",
+        "outputId": "8dc0cbbf-1b75-43fb-f48b-3e230633535f"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a value: 5\n",
+            "The type of variable is: <class 'str'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "ApkjxvlWU-GE"
+      }
+    }
+  ]
+}
