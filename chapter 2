@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPOPD+idoGvj8gsxUwisuxR",
+      "authorship_tag": "ABX9TyNggy/uR2rvkLDEeab4q5aF",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -52,17 +52,17 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "MjI8yJtbUPv7",
-        "outputId": "95c404e6-bd35-4fef-d156-028966c15a36"
+        "outputId": "e577302a-53d1-4360-c88b-8d419221305f"
       },
-      "execution_count": 7,
+      "execution_count": 1,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Enter first number: 4\n",
-            "Enter second number: 4\n",
-            "Addition = 8\n"
+            "Enter first number: 3\n",
+            "Enter second number: 3\n",
+            "Addition = 6\n"
           ]
         }
       ]
@@ -91,17 +91,17 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "h8v8ilefVcDc",
-        "outputId": "eeb67f01-01d3-42f1-8223-52ca1524f3a9"
+        "outputId": "1540fdcb-0529-4ee1-9207-3cd07be24ecd"
       },
-      "execution_count": 8,
+      "execution_count": 2,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Enter a number: 5\n",
-            "Enter the divisor: 3\n",
-            "Remainder = 2\n"
+            "Enter a number: 4\n",
+            "Enter the divisor: 2\n",
+            "Remainder = 0\n"
           ]
         }
       ]
@@ -127,15 +127,15 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "cfIkKLXmWHHk",
-        "outputId": "8dc0cbbf-1b75-43fb-f48b-3e230633535f"
+        "outputId": "9d3252da-be08-4d2e-b1e5-318acbc7f19d"
       },
-      "execution_count": 9,
+      "execution_count": 3,
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Enter a value: 5\n",
+            "Enter a value: 3\n",
             "The type of variable is: <class 'str'>\n"
           ]
         }
@@ -147,6 +147,123 @@
       "metadata": {
         "id": "ApkjxvlWU-GE"
       }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "use comparison operator to find out whether 'a' given variable a is greater than 'b' or not .take a=34 and b=80"
+      ],
+      "metadata": {
+        "id": "ERXLnQzYVlBh"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = 34\n",
+        "b = 80\n",
+        "\n",
+        "print(a > b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ykiF7UJDWO_v",
+        "outputId": "d7b79261-196f-4c57-a19a-25c5c11eb18f"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "write a python program to find an average of two numbers entered by the user."
+      ],
+      "metadata": {
+        "id": "OFdPdKJlWk2_"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Input two numbers from the user\n",
+        "a = float(input(\"Enter first number: \"))\n",
+        "b = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "# Calculate average\n",
+        "average = (a + b) / 2\n",
+        "\n",
+        "# Display the result\n",
+        "print(\"Average of two numbers is:\", average)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5xmevs2hXIcP",
+        "outputId": "7515c3ce-cd61-486a-8df2-59e2b6e90c6c"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 6\n",
+            "Enter second number: 3 \n",
+            "Average of two numbers is: 4.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "write a python program to caclulate the square of a number enteredby the user."
+      ],
+      "metadata": {
+        "id": "wshXRFZQXVNe"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Take a number from the user\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "# Calculate the square\n",
+        "square = num * num\n",
+        "\n",
+        "# Display the result\n",
+        "print(\"Square of the number is:\", square)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "O5OUhdYYX3GA",
+        "outputId": "df92adfb-323f-476d-bc22-9f6a37fa1d04"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 8\n",
+            "Square of the number is: 64\n"
+          ]
+        }
+      ]
     }
   ]
 }
